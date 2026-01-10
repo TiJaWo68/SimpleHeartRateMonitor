@@ -1,6 +1,6 @@
 package com.simplehrm.infra;
 
-import com.simplehrm.core.BluetoothService;
+import com.simplehrm.core.IBluetoothService;
 import com.simplehrm.core.Device;
 import com.simplehrm.core.HeartRateListener;
 import org.slf4j.Logger;
@@ -11,7 +11,7 @@ import java.util.List;
 import java.util.Random;
 import java.util.concurrent.*;
 
-public class MockBluetoothService implements BluetoothService {
+public class MockBluetoothService implements IBluetoothService {
     private static final Logger logger = LoggerFactory.getLogger(MockBluetoothService.class);
     private ScheduledExecutorService scheduler;
     private final Random random = new Random();

@@ -1,16 +1,15 @@
 package com.simplehrm.ui;
 
-import com.simplehrm.core.BluetoothService;
+import com.simplehrm.core.IBluetoothService;
 import com.simplehrm.core.Device;
 import com.simplehrm.core.HeartRateListener;
 import com.simplehrm.infra.CsvDataLogger;
 
 import javax.swing.*;
 import java.awt.*;
-import java.util.List;
 
 public class MainWindow extends JFrame implements HeartRateListener {
-    private final BluetoothService bluetoothService;
+    private final IBluetoothService bluetoothService;
     private final CsvDataLogger dataLogger;
 
     private DefaultListModel<Device> deviceListModel;
@@ -20,7 +19,7 @@ public class MainWindow extends JFrame implements HeartRateListener {
     private JButton connectButton;
     private JButton disconnectButton;
 
-    public MainWindow(BluetoothService bluetoothService, CsvDataLogger dataLogger) {
+    public MainWindow(IBluetoothService bluetoothService, CsvDataLogger dataLogger) {
         this.bluetoothService = bluetoothService;
         this.dataLogger = dataLogger;
 

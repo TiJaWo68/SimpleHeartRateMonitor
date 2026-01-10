@@ -16,7 +16,7 @@ public class HeartRateMonitorApp {
         }
 
         SwingUtilities.invokeLater(() -> {
-            BluetoothService bluetoothService = new MockBluetoothService();
+            IBluetoothService bluetoothService = new MockBluetoothService();
             CsvDataLogger logger = new CsvDataLogger();
 
             MainWindow mainWindow = new MainWindow(bluetoothService, logger);

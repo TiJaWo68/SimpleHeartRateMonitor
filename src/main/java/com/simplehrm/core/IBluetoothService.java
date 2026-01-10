@@ -3,7 +3,7 @@ package com.simplehrm.core;
 import java.util.List;
 import java.util.concurrent.CompletableFuture;
 
-public interface BluetoothService {
+public interface IBluetoothService {
     /**
      * Scans for available BLE devices.
      * 
